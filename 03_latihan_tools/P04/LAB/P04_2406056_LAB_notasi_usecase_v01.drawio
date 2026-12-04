@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram name="Page-1" id="fZlaHiZVdz-Td1y6xbVz">
-        <mxGraphModel dx="1573" dy="3229" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="1710" dy="3054" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -16,7 +16,7 @@
                 <mxCell id="FeadV-xcouJEgNZXIcgx-12" edge="1" parent="1" source="FeadV-xcouJEgNZXIcgx-5" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=default;endArrow=none;endFill=0;sourcePerimeterSpacing=-50;fixedPointSpacing=1;" target="FeadV-xcouJEgNZXIcgx-10" value="">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
-                <mxCell id="FeadV-xcouJEgNZXIcgx-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Mahasiswa&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                <mxCell id="FeadV-xcouJEgNZXIcgx-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="&lt;div&gt;Peminjam&lt;/div&gt;" vertex="1">
                     <mxGeometry height="70" width="30" x="-740" y="-1640" as="geometry"/>
                 </mxCell>
                 <mxCell id="ekaM0ndlBQ8CNpG4k0tD-17" edge="1" parent="1" source="FeadV-xcouJEgNZXIcgx-6" style="edgeStyle=none;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="ekaM0ndlBQ8CNpG4k0tD-16">
@@ -100,13 +100,13 @@
                 <mxCell id="ekaM0ndlBQ8CNpG4k0tD-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Mahasiswa&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
                     <mxGeometry height="50" width="30" x="-750" y="-1810" as="geometry"/>
                 </mxCell>
-                <mxCell id="ekaM0ndlBQ8CNpG4k0tD-8" edge="1" parent="1" source="ekaM0ndlBQ8CNpG4k0tD-2" style="edgeStyle=none;html=1;" target="FeadV-xcouJEgNZXIcgx-5">
+                <mxCell id="ekaM0ndlBQ8CNpG4k0tD-8" edge="1" parent="1" source="ekaM0ndlBQ8CNpG4k0tD-2" style="edgeStyle=none;html=1;endArrow=block;endFill=0;" target="FeadV-xcouJEgNZXIcgx-5">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="ekaM0ndlBQ8CNpG4k0tD-2" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="Mahasiswa&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
                     <mxGeometry height="70" width="40" x="-760" y="-1440" as="geometry"/>
                 </mxCell>
-                <mxCell id="ekaM0ndlBQ8CNpG4k0tD-6" edge="1" parent="1" source="ekaM0ndlBQ8CNpG4k0tD-1" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="FeadV-xcouJEgNZXIcgx-5">
+                <mxCell id="ekaM0ndlBQ8CNpG4k0tD-6" edge="1" parent="1" source="ekaM0ndlBQ8CNpG4k0tD-1" style="edgeStyle=none;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=block;endFill=0;" target="FeadV-xcouJEgNZXIcgx-5">
                     <mxGeometry relative="1" as="geometry"/>
                 </mxCell>
                 <mxCell id="ekaM0ndlBQ8CNpG4k0tD-10" edge="1" parent="1" source="ekaM0ndlBQ8CNpG4k0tD-9" style="edgeStyle=none;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;" target="FeadV-xcouJEgNZXIcgx-11">
